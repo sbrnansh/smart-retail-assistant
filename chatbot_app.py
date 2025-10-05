@@ -153,15 +153,19 @@ Bantu user menganalisis data penjualan dari file CSV yang sudah diunggah. Berika
 """
 
 # -----------------------------------------------------
-# 4) INIT AGENT
+# 4) INIT AGENT (Fix untuk Streamlit Cloud)
 # -----------------------------------------------------
+# Prioritaskan API key dari Secrets (Cloud), lalu fallback ke sidebar
+google_api_key = google_api_key or os.getenv("GOOGLE_API_KEY")
+
+if not google_api_key:
+    st.warning("🔑 Masukkan Google API Key di sidebar atau set di Streamlit Secrets untuk memulai.")
+    st.stop()
+
 if ("agent" not in st.session_state) or (st.session_state.get("_key") != google_api_key):
-    if not google_api_key:
-        st.warning("🔑 Masukkan Google API Key di sidebar untuk mulai.")
-        st.stop()
     try:
         llm = ChatGoogleGenerativeAI(
-            model="gemini-2.5-flash",
+            model="gemini-2.0-flash-exp",  # aman di cloud
             google_api_key=google_api_key,
             temperature=0.2,
         )
@@ -175,6 +179,7 @@ if ("agent" not in st.session_state) or (st.session_state.get("_key") != google_
     except Exception as e:
         st.error(f"Konfigurasi LLM error: {e}")
         st.stop()
+
 
 # -----------------------------------------------------
 # 5) CHAT MEMORY & RESET
