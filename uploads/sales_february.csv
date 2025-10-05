@@ -1,0 +1,51 @@
+sale_date,invoice_id,customer_name,customer_city,product_name,category,quantity,price_per_unit,total
+2025-02-21,INV1002,Jojo,Bandung,Es Kopi Susu,Kopi,3,25000,75000
+2025-02-08,INV1002,Ana,Surabaya,Cappuccino,Kopi,1,30000,30000
+2025-02-22,INV1003,Amel,Bandung,Mineral Water,Lainnya,1,10000,10000
+2025-02-19,INV1004,Eka,Depok,Es Kopi Susu,Kopi,1,25000,25000
+2025-02-03,INV1005,Ana,Surabaya,Matcha Latte,Non-Kopi,5,32000,160000
+2025-02-20,INV1006,Andi,Bandung,Mineral Water,Lainnya,2,10000,20000
+2025-02-23,INV1007,Rizka,Cirebon,Mineral Water,Lainnya,4,10000,40000
+2025-02-08,INV1008,Fajar,Tangerang,Brown Sugar Latte,Kopi,3,33000,99000
+2025-02-26,INV1009,Ayu,Bandung,Es Kopi Susu,Kopi,2,25000,50000
+2025-02-23,INV1020,Eka,Depok,Roti Bakar,Snack,3,18000,54000
+2025-02-05,INV1021,Ana,Surabaya,Roti Bakar,Snack,1,18000,18000
+2025-02-03,INV1022,Eka,Depok,Americano,Kopi,3,28000,84000
+2025-02-28,INV1023,Rani,Bekasi,Brown Sugar Latte,Kopi,3,33000,99000
+2025-02-26,INV1024,Andi,Bandung,Croissant,Snack,5,22000,110000
+2025-02-04,INV1025,Farhan,Bandung,Kentang Goreng,Snack,1,20000,20000
+2025-02-18,INV1026,Aji,Bandung,Brown Sugar Latte,Kopi,3,33000,99000
+2025-02-19,INV1027,Ana,Surabaya,Americano,Kopi,1,28000,28000
+2025-02-22,INV1028,Ana,Surabaya,Chocolate Ice,Non-Kopi,1,27000,27000
+2025-02-28,INV1029,Ana,Surabaya,Americano,Kopi,4,28000,112000
+2025-02-09,INV1020,Fajar,Tangerang,Roti Bakar,Snack,2,18000,36000
+2025-02-12,INV1021,Rani,Bekasi,Matcha Latte,Non-Kopi,3,32000,96000
+2025-02-23,INV1022,Farhan,Bandung,Americano,Kopi,5,28000,140000
+2025-02-21,INV1023,Rizky,Jakarta,Mineral Water,Lainnya,2,10000,20000
+2025-02-06,INV1024,Fajar,Tangerang,Kentang Goreng,Snack,3,20000,60000
+2025-02-30,INV1025,Rizka,Cirebon,Mineral Water,Lainnya,2,10000,20000
+2025-02-22,INV1026,Rani,Bekasi,Es Kopi Susu,Kopi,2,25000,50000
+2025-02-27,INV1027,Andi,Bandung,Roti Bakar,Snack,4,18000,72000
+2025-02-09,INV1028,Jojo,Bandung,Matcha Latte,Non-Kopi,5,32000,160000
+2025-02-29,INV1029,Amel,Bandung,Roti Bakar,Snack,2,18000,36000
+2025-02-21,INV1030,Fajar,Tangerang,Kentang Goreng,Snack,4,20000,80000
+2025-02-05,INV1031,Aji,Bandung,Cappuccino,Kopi,2,30000,60000
+2025-02-24,INV1032,Maya,Bogor,Mineral Water,Lainnya,3,10000,30000
+2025-02-24,INV1033,Naufal,Cimahi,Kentang Goreng,Snack,5,20000,100000
+2025-02-13,INV1034,Rani,Bekasi,Matcha Latte,Non-Kopi,2,32000,64000
+2025-02-17,INV1035,Fajar,Tangerang,Americano,Kopi,1,28000,28000
+2025-02-28,INV1036,Jojo,Bandung,Cappuccino,Kopi,2,30000,60000
+2025-02-26,INV1037,Rizka,Cirebon,Kentang Goreng,Snack,5,20000,100000
+2025-02-03,INV1038,Eka,Depok,Kentang Goreng,Snack,5,20000,100000
+2025-02-15,INV1039,Maya,Bogor,Chocolate Ice,Non-Kopi,5,27000,135000
+2025-02-28,INV1040,Andi,Bandung,Americano,Kopi,5,28000,140000
+2025-02-25,INV1041,Aji,Bandung,Roti Bakar,Snack,1,18000,18000
+2025-02-10,INV1042,Eka,Depok,Cappuccino,Kopi,4,30000,120000
+2025-02-02,INV1043,Amel,Bandung,Chocolate Ice,Non-Kopi,5,27000,135000
+2025-02-25,INV1044,Rizky,Jakarta,Mineral Water,Lainnya,1,10000,10000
+2025-02-28,INV1045,Rizka,Cirebon,Chocolate Ice,Non-Kopi,5,27000,135000
+2025-02-20,INV1046,Ana,Surabaya,Cappuccino,Kopi,3,30000,90000
+2025-02-25,INV1047,Rizky,Jakarta,Mineral Water,Lainnya,5,10000,50000
+2025-02-30,INV1048,Andi,Bandung,Brown Sugar Latte,Kopi,3,33000,99000
+2025-02-16,INV1049,Andi,Bandung,Americano,Kopi,3,28000,84000
+2025-02-29,INV1050,Ayu,Bandung,Chocolate Ice,Non-Kopi,2,27000,54000
